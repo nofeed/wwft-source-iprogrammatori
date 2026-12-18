@@ -44,6 +44,7 @@ class IProgrammatori(SourceAdapter):
             "their own search and never publishes it."
         ),
         attribution='Show "Fonte: iProgrammatori.it" next to every ad, linked to the listing URL.',
+        credit="Fonte: iProgrammatori.it",
         # The feed states no update interval: one fetch every 6 hours.
         rate_limit_per_minute=4 / (24 * 60),
         countries={"it": Country("EUR")},

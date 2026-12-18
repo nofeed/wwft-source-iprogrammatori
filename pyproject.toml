@@ -42,8 +42,6 @@ select = ["E", "F", "I", "W", "UP", "B", "SIM", "BLE", "C901", "PLR0912", "PLR09
 python_version = "3.12"
 ignore_missing_imports = true
 strict = true
-# wwft ships no py.typed yet, so its classes are Any to mypy.
-disallow_subclassing_any = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

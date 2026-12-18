@@ -22,13 +22,13 @@ A [wwft](https://github.com/nofeed/wwft) source plugin that finds Italian IT job
 From wwft 0.1.1:
 
 ```sh
-wwft source add iprogrammatori
+wwft source add https://github.com/nofeed/wwft-source-iprogrammatori
 ```
 
-`wwft source add` is not in a wwft release yet. Until it is, install the plugin next to wwft by hand:
+With wwft 0.1.0, install the plugin next to wwft by hand:
 
 ```sh
-uv tool install wwft --with git+https://github.com/nofeed/wwft-source-iprogrammatori
+uv tool install "wwft @ git+https://github.com/nofeed/wwft@v0.1.0" --with git+https://github.com/nofeed/wwft-source-iprogrammatori
 ```
 
 Like any third-party source, it stays off until you switch it on:
