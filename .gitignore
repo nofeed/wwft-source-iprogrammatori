@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv*/
+/build/
+/dist/
+
+# Local-only agent configuration (never commit).
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# A local copy of the real feed: its text may never be committed (iProgrammatori terms, §16).
+*.xml
+!tests/fixtures/*.xml

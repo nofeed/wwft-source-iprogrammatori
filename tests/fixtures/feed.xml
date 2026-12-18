@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic: made-up ads in the shape of the iProgrammatori.it aggregator feed. No real listing text. -->
+<iprogrammatori>
+<job>
+<id><![CDATA[900001]]></id>
+<title><![CDATA[Sviluppatore Python &amp; Django]]></title>
+<url><![CDATA[https://www.iprogrammatori.it/lavoro/dettaglio-annuncio_sviluppatore-python-django_900001.aspx]]></url>
+<content><![CDATA[Azienda di esempio cerca uno sviluppatore Python.
+
+Il ruolo:   sviluppo di servizi web &amp; API.
+Sede di lavoro a Milano.]]></content>
+<city><![CDATA[Milano]]></city>
+<company><![CDATA[Esempio Srl]]></company>
+<requirements><![CDATA[Python, Django, PostgreSQL]]></requirements>
+<date><![CDATA[03/12/2026]]></date>
+<jobtype><![CDATA[Full time]]></jobtype>
+</job>
+<job>
+<id><![CDATA[900002]]></id>
+<title><![CDATA[Sistemista di prova per test]]></title>
+<url><![CDATA[https://www.iprogrammatori.it/lavoro/dettaglio-annuncio_sistemista-di-prova-per-test_900002.aspx]]></url>
+<content><![CDATA[Ricerchiamo un sistemista per un progetto di prova.]]></content>
+<city><![CDATA[Smart Working]]></city>
+<company><![CDATA[Prova Consulting S.r.l.]]></company>
+<requirements><![CDATA[]]></requirements>
+<date><![CDATA[28/11/2026]]></date>
+<jobtype><![CDATA[Full time]]></jobtype>
+</job>
+</iprogrammatori>

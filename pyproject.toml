@@ -1,0 +1,66 @@
+[build-system]
+requires = ["uv_build>=0.12,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "wwft-source-iprogrammatori"
+version = "0.1.0"
+description = "iProgrammatori.it job feed as a wwft discovery source for Italian IT jobs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Nicholas Wieland", email = "ngw@nofeed.org" }]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["wwft>=0.1.0,<0.2"]
+
+[project.urls]
+Homepage = "https://github.com/nofeed/wwft-source-iprogrammatori"
+Source = "https://github.com/nofeed/wwft-source-iprogrammatori"
+Issues = "https://github.com/nofeed/wwft-source-iprogrammatori/issues"
+
+[project.entry-points."wwft.sources"]
+iprogrammatori = "wwft_source_iprogrammatori:IProgrammatori"
+
+[tool.uv.sources]
+wwft = { git = "https://github.com/nofeed/wwft", branch = "main" }
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "SIM", "BLE", "C901", "PLR0912", "PLR0913", "PLR0915", "ERA001", "RUF100"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+strict = true
+# wwft ships no py.typed yet, so its classes are Any to mypy.
+disallow_subclassing_any = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=wwft_source_iprogrammatori --cov-report=term-missing"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 95
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.6",
+]
