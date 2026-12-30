@@ -16,14 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-      # Core from the head of its main branch, not the commit in uv.lock.
-      - run: uv sync --upgrade-package wwft
+      - name: Install against wwft main
+        run: uv venv && uv pip install "wwft @ git+https://github.com/nofeed/wwft@main" -e . --group dev
       - name: Ruff lint
-        run: uv run ruff check src tests
+        run: uv run --no-sync ruff check src tests
       - name: Ruff format check
-        run: uv run ruff format --check src tests
+        run: uv run --no-sync ruff format --check src tests
       - name: mypy
-        run: uv run mypy src
+        run: uv run --no-sync mypy src
       - name: Build sdist and wheel
         run: uv build
 
@@ -38,9 +38,10 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python }}
-      - run: uv sync --upgrade-package wwft
+      - name: Install against wwft main
+        run: uv venv && uv pip install "wwft @ git+https://github.com/nofeed/wwft@main" -e . --group dev
       - name: Run test suite (>=95% coverage required)
-        run: uv run pytest
+        run: uv run --no-sync pytest
 
   # Always reports, so branch protection can require this one job name.
   ci:

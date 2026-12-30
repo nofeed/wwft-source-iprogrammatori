@@ -39,12 +39,14 @@ wwft set sources.enabled iprogrammatori
 
 ## Development
 
+wwft is not on PyPI yet, so the plugin installs against wwft main:
+
 ```sh
-uv sync
-uv run ruff check src tests
-uv run ruff format --check src tests
-uv run mypy src
-uv run pytest
+uv venv && uv pip install "wwft @ git+https://github.com/nofeed/wwft@main" -e . --group dev
+uv run --no-sync ruff check src tests
+uv run --no-sync ruff format --check src tests
+uv run --no-sync mypy src
+uv run --no-sync pytest
 ```
 
 The tests run offline against core's adapter conformance checks.
