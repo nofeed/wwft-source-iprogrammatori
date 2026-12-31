@@ -28,9 +28,6 @@ Issues = "https://github.com/nofeed/wwft-source-iprogrammatori/issues"
 [project.entry-points."wwft.sources"]
 iprogrammatori = "wwft_source_iprogrammatori:IProgrammatori"
 
-[tool.uv.sources]
-wwft = { git = "https://github.com/nofeed/wwft", branch = "main" }
-
 [tool.ruff]
 line-length = 110
 target-version = "py312"
